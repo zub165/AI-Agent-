@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - Medical Assistant Doc Notes</title>
+    <title>Privacy Policy - Medical HOPI Assistant</title>
     <style>
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
@@ -44,143 +44,181 @@
             margin: 20px 0;
             border-left: 4px solid #ffc107;
         }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 16px 0;
+            font-size: 15px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+            vertical-align: top;
+        }
+        th {
+            background-color: #f8f9fa;
+        }
     </style>
 </head>
 <body>
     <h1>Privacy Policy</h1>
     <p><strong>Effective Date:</strong> August 15, 2024</p>
-    <p><strong>Last Updated:</strong> April 27, 2026</p>
+    <p><strong>Last Updated:</strong> May 25, 2026</p>
+    <p>This policy applies to the <strong>Medical HOPI Assistant</strong> mobile app (iOS and Android) and related services operated by Muhammad Malik / Innovators Generation.</p>
 
     <div class="medical-disclaimer">
         <h3>⚠️ Medical Disclaimer</h3>
-        <p><strong>This app is for educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment.</strong> Always seek the advice of your physician or other qualified health provider with any questions you may have regarding a medical condition.</p>
+        <p><strong>This app is for educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment.</strong> Always seek the advice of your physician or other qualified health provider with any questions you may have regarding a medical condition. In a medical emergency, call your local emergency number (for example, 911 in the United States).</p>
     </div>
 
     <h2>1. Information We Collect</h2>
-    
+    <p>We collect information to provide AI-assisted symptom triage, chat assessments, and HOPI-style note generation. We do <strong>not</strong> sell your personal information.</p>
+
     <h3>1.1 Information You Provide</h3>
     <ul>
-        <li><strong>Account Information (if you create an account):</strong> Email address and any other details you provide</li>
-        <li><strong>Health-Related Inputs:</strong> Symptoms and health questions you type or speak into the app</li>
-        <li><strong>Generated Content:</strong> AI-generated summaries/notes created from your inputs (for example, HPI/HOPI-style summaries if the feature is enabled)</li>
-        <li><strong>Voice Data (if you use voice features):</strong> Audio/transcripts used to convert speech to text or read responses aloud</li>
-        <li><strong>Content Reports:</strong> Reports you submit about AI-generated content</li>
-        <li><strong>Subscription Information:</strong> Purchase history and subscription status</li>
+        <li><strong>Health-related inputs:</strong> Symptoms, medical questions, and clinical details you type or dictate into Chat or HOPI features.</li>
+        <li><strong>Generated content:</strong> AI-generated triage summaries, assessments, and HOPI-style notes created from your inputs.</li>
+        <li><strong>Voice input (optional):</strong> When you use speech-to-text, your device’s speech recognition may process audio to produce text. We do not intend to store raw audio on our servers unless required to provide the feature.</li>
+        <li><strong>Content reports (optional):</strong> If you flag AI content, you may submit the message text, a reason, and optional details.</li>
+        <li><strong>Account deletion requests (optional):</strong> If you use in-app account deletion, you may provide an email address and reason; this is used to process your request.</li>
+        <li><strong>Subscription status:</strong> We receive subscription/purchase status from Apple App Store and Google Play (we do not receive your full payment card number).</li>
     </ul>
 
-    <h3>1.2 Automatically Collected Information</h3>
+    <h3>1.2 Information Collected Automatically</h3>
     <ul>
-        <li><strong>Device Information:</strong> Device type, operating system, app version</li>
-        <li><strong>Usage Data:</strong> Feature usage, interaction patterns, error logs</li>
-        <li><strong>Approximate Location:</strong> Country/region derived from device settings or IP (when available) to support language and compliance</li>
-        <li><strong>Advertising Data (if ads are enabled):</strong> Advertising identifiers and ad performance signals as provided by your device/ads SDK</li>
+        <li><strong>Session identifier:</strong> A random <code>session_id</code> (for example, <code>direct-…</code>) sent with chat and HOPI requests so conversations stay in context on our servers.</li>
+        <li><strong>Usage data:</strong> Feature usage counts (for example, monthly HOPI/chat limits) stored on your device and used to enforce plan limits.</li>
+        <li><strong>App settings:</strong> Language preference, theme, and configuration stored locally on your device.</li>
+        <li><strong>Device/app metadata:</strong> Basic technical information needed to operate the service (for example, app version, platform).</li>
+    </ul>
+
+    <h3>1.3 What We Do Not Collect (current app version)</h3>
+    <ul>
+        <li>We do <strong>not</strong> require a user account for core chat/HOPI features.</li>
+        <li>We do <strong>not</strong> collect precise GPS location in the app.</li>
+        <li>We do <strong>not</strong> use third-party advertising SDKs or sell data for advertising in the current app version.</li>
+        <li>We do <strong>not</strong> access your contacts, photos, or HealthKit/clinical records APIs unless a future version explicitly requests permission.</li>
     </ul>
 
     <h2>2. How We Use Your Information</h2>
     <ul>
-        <li>Provide and improve our AI-powered medical assistance services</li>
-        <li>Generate HOPI notes and medical responses</li>
-        <li>Process subscription payments and manage your account</li>
-        <li>Respond to your support requests and content reports</li>
-        <li>Analyze app usage to improve functionality</li>
-        <li>Comply with legal obligations and enforce our terms</li>
+        <li>Provide quick triage, follow-up assessments, and HOPI note generation</li>
+        <li>Maintain conversation context using <code>session_id</code> on our backend</li>
+        <li>Enforce free-tier and premium usage limits</li>
+        <li>Process subscriptions through Apple/Google</li>
+        <li>Investigate content reports and abuse</li>
+        <li>Improve reliability, security, and quality of the service</li>
+        <li>Comply with legal obligations and enforce our <a href="terms.html">Terms of Use</a></li>
     </ul>
 
-    <h2>3. Subscription and Payment Information</h2>
+    <h2>3. App Store Privacy Labels (Summary)</h2>
+    <p>Our Apple App Store “App Privacy” disclosure may include the following categories (aligned with this policy):</p>
+    <table>
+        <thead>
+            <tr><th>Category</th><th>Examples in this app</th><th>Linked to identity?</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Health</td><td>Symptoms and clinical text you submit</td><td>Generally no (anonymous session)</td></tr>
+            <tr><td>User content</td><td>Chat/HOPI text, reports, optional translation text</td><td>Generally no</td></tr>
+            <tr><td>Audio</td><td>Voice dictation (device speech recognition)</td><td>Generally no</td></tr>
+            <tr><td>Identifiers</td><td><code>session_id</code> for chat memory</td><td>Generally no</td></tr>
+            <tr><td>Usage data</td><td>Feature usage / plan limits on device</td><td>Generally no</td></tr>
+            <tr><td>Purchases</td><td>Subscription status via App Store / Play</td><td>May be linked to store account</td></tr>
+        </tbody>
+    </table>
+    <p>We do not use this data for cross-app tracking or third-party advertising.</p>
+
+    <h2>4. Subscription and Payment Information</h2>
     <div class="subscription-info">
         <h3>Auto-Renewable Subscriptions</h3>
         <ul>
             <li><strong>Premium Monthly:</strong> $9.99/month, automatically renews unless cancelled</li>
             <li><strong>Premium Yearly:</strong> $99.99/year, automatically renews unless cancelled</li>
-            <li><strong>Cancellation:</strong> Manage subscriptions in your Apple ID account settings</li>
-            <li><strong>Refunds:</strong> Contact Apple Support for subscription refunds</li>
+            <li><strong>Cancellation:</strong> Manage subscriptions in your Apple ID or Google Play account settings</li>
+            <li><strong>Refunds:</strong> Contact Apple Support or Google Play support for subscription refunds</li>
         </ul>
-        <p><strong>Payment Processing:</strong> Payments are processed through Apple’s App Store (and/or Google Play, depending on your platform). We do not store full payment card information.</p>
+        <p><strong>Payment processing:</strong> Payments are processed by Apple App Store and/or Google Play. We do not store full payment card numbers.</p>
     </div>
 
-    <h2>4. Data Sharing and Disclosure</h2>
-    <p>We do not sell, trade, or rent your personal information to third parties. We may share information in the following circumstances:</p>
+    <h2>5. Data Sharing and Third Parties</h2>
+    <p>We do not sell, trade, or rent your personal information. We may share information only as described below:</p>
     <ul>
-        <li><strong>Service Providers:</strong> With vendors that help us operate the app (for example: cloud hosting, AI processing, crash reporting, analytics, ads, and payment/subscription platforms)</li>
-        <li><strong>Legal Requirements:</strong> When required by law or to protect our rights</li>
-        <li><strong>Content Moderation:</strong> Content reports may be shared with our moderation team</li>
-        <li><strong>Business Transfers:</strong> In connection with a merger, acquisition, or sale of assets</li>
+        <li><strong>Our servers:</strong> Chat and HOPI requests are sent to our backend API (for example, <code>/api/chat/direct</code>, <code>/api/hopi</code>) for processing, retrieval-augmented medical knowledge, and session memory.</li>
+        <li><strong>AI / cloud providers:</strong> We may use third-party AI or hosting providers to generate responses. Data sent may include your message text, <code>session_id</code>, and language code.</li>
+        <li><strong>Translation (optional):</strong> If you enable auto-translation, message text may be sent to a translation service (for example, Google Translate) to display results in your chosen language.</li>
+        <li><strong>Apple / Google:</strong> For in-app purchases and platform services.</li>
+        <li><strong>Legal and safety:</strong> When required by law, to protect users, or to prevent fraud/abuse.</li>
+        <li><strong>Business transfers:</strong> In connection with a merger, acquisition, or asset sale (with notice where required).</li>
     </ul>
+
     <div class="highlight">
-        <h3>AI Processing (OpenAI)</h3>
+        <h3>Direct chat flow (no separate intake questionnaire)</h3>
         <p>
-            When you use the AI chat features, we send certain data to our backend server and to <strong>OpenAI</strong> (a third‑party AI provider)
-            to generate responses.
-        </p>
-        <p><strong>Data sent for AI processing may include:</strong></p>
-        <ul>
-            <li><strong>Chat content:</strong> the symptoms/questions you type (and any intake answers you submit)</li>
-            <li><strong>Session identifier:</strong> a session_id used to keep your conversation together</li>
-            <li><strong>Language code:</strong> your selected language (for example: en, es, ur, ar)</li>
-        </ul>
-        <p>
-            We require your permission before the first AI request is sent. You can review or reset this permission in the app at
-            <strong>Settings → AI Data Sharing</strong>.
+            In the direct-chat experience, your first message receives a <strong>quick triage</strong> response.
+            A follow-up message in the same session may receive a <strong>full assessment</strong>.
+            We use <code>session_id</code> and optional <code>new_case</code> flags to manage conversation state—not your name or email unless you provide it elsewhere.
         </p>
     </div>
 
-    <h2>5. Data Security</h2>
-    <p>We implement appropriate technical and organizational measures to protect your personal information:</p>
+    <h2>6. Data Security</h2>
+    <p>We use reasonable technical and organizational measures, including:</p>
     <ul>
-        <li>Encryption of data in transit and at rest</li>
-        <li>Secure authentication and access controls</li>
-        <li>Regular security assessments and updates</li>
-        <li>Limited access to personal information on a need-to-know basis</li>
+        <li>Encryption of data in transit (HTTPS/TLS)</li>
+        <li>Access controls on servers and databases</li>
+        <li>Limited access to operational data on a need-to-know basis</li>
+        <li>Periodic review of security practices</li>
+    </ul>
+    <p>No method of transmission or storage is 100% secure; we cannot guarantee absolute security.</p>
+
+    <h2>7. Data Retention</h2>
+    <ul>
+        <li><strong>Server chat/HOPI sessions:</strong> Retained as needed to provide the service and session memory; you can clear a session in-app (for example, “New symptom”) or request deletion.</li>
+        <li><strong>On-device data:</strong> Settings and usage counters remain until you delete the app or use account/data deletion in Settings.</li>
+        <li><strong>Content reports:</strong> Retained as needed to investigate abuse.</li>
+        <li><strong>Subscriptions:</strong> Governed by Apple/Google record retention.</li>
     </ul>
 
-    <h2>6. Data Retention</h2>
+    <h2>8. Your Rights and Choices</h2>
     <ul>
-        <li><strong>Account Data:</strong> Retained while your account is active, then deleted or anonymized when you request deletion (subject to legal obligations)</li>
-        <li><strong>Health-Related Inputs & Generated Content:</strong> Retained as needed to provide the service and improve reliability; you can request deletion</li>
-        <li><strong>Voice Data:</strong> When used, we retain it only as long as needed to provide the voice feature; we do not intend to keep raw audio long-term unless you explicitly save it</li>
-        <li><strong>Usage/Diagnostics:</strong> Retained for a limited period to maintain and improve the app</li>
-        <li><strong>Content Reports:</strong> Retained as needed to investigate and prevent abuse</li>
+        <li><strong>Clear chat:</strong> Use in-app options to clear conversation history / start a new symptom.</li>
+        <li><strong>Delete local data:</strong> Use Settings → delete account/data (where available) or uninstall the app.</li>
+        <li><strong>Subscriptions:</strong> Manage or cancel in Apple ID / Google Play settings.</li>
+        <li><strong>Access, correction, deletion:</strong> Email us at <a href="mailto:zub165@yahoo.com">zub165@yahoo.com</a> for privacy requests (we may need to verify your request).</li>
+        <li><strong>California / GDPR:</strong> You may have additional rights depending on your region; contact us to exercise them.</li>
     </ul>
 
-    <h2>7. Your Rights and Choices</h2>
+    <h2>9. Children's Privacy</h2>
+    <p>The app is not intended for children under 13. We do not knowingly collect personal information from children under 13. Contact us if you believe a child has provided data.</p>
+
+    <h2>10. International Users</h2>
+    <p>Your information may be processed in the United States or other countries where our service providers operate. By using the app, you understand your data may be transferred internationally.</p>
+
+    <h2>11. Legal Basis (GDPR / UK GDPR)</h2>
     <ul>
-        <li><strong>Access:</strong> Request a copy of your personal information</li>
-        <li><strong>Correction:</strong> Update or correct your information</li>
-        <li><strong>Deletion:</strong> Request deletion of your account and data</li>
-        <li><strong>Portability:</strong> Export your data in a machine-readable format</li>
-        <li><strong>Opt-out:</strong> Unsubscribe from marketing communications</li>
+        <li><strong>Contract:</strong> To provide chat, HOPI, and subscriptions you request</li>
+        <li><strong>Legitimate interests:</strong> Security, abuse prevention, and service improvement</li>
+        <li><strong>Consent:</strong> Where required for optional features (for example, translation or voice)</li>
+        <li><strong>Legal obligation:</strong> Compliance with applicable law</li>
     </ul>
 
-    <h2>8. Children's Privacy</h2>
-    <p>Our app is not intended for children under 13. We do not knowingly collect personal information from children under 13. If you believe we have collected information from a child under 13, please contact us immediately.</p>
+    <h2>12. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy. Material changes will be posted at this URL with an updated “Last Updated” date. Continued use after changes means you accept the updated policy.</p>
 
-    <h2>9. International Users</h2>
-    <p>If you are using our app from outside the United States, please note that your information may be transferred to and processed in the United States. By using our app, you consent to such transfer and processing.</p>
-
-    <h2>10. Legal Basis for Processing (GDPR/CCPA)</h2>
-    <ul>
-        <li><strong>Consent:</strong> For optional features where required (for example, certain analytics/ads choices where applicable)</li>
-        <li><strong>Contract:</strong> To provide the service you request and manage subscriptions</li>
-        <li><strong>Legitimate Interests:</strong> To keep the app secure, prevent abuse, and improve reliability</li>
-        <li><strong>Legal Obligations:</strong> To comply with applicable laws and enforce our terms</li>
-    </ul>
-
-    <h2>11. Changes to This Privacy Policy</h2>
-    <p>We may update this Privacy Policy from time to time. We will notify you of any material changes by posting the new Privacy Policy in the app and updating the "Last Updated" date.</p>
-
-    <h2>12. Contact Us</h2>
+    <h2>13. Contact Us</h2>
     <div class="highlight">
-        <p><strong>For privacy-related questions or concerns:</strong></p>
-        <p>Email: zub165@yahoo.com</p>
-        <p>Response Time: 24–48 hours (Mon–Fri)</p>
+        <p><strong>Privacy questions or data requests:</strong></p>
+        <p>Email: <a href="mailto:zub165@yahoo.com">zub165@yahoo.com</a></p>
+        <p>Response time: typically 24–48 hours (Monday–Friday)</p>
+        <p>Account deletion help: <a href="delete-account.html">Delete account information</a></p>
     </div>
 
-    <h2>13. HIPAA Compliance</h2>
-    <p>While we strive to protect your health information, this app is not a covered entity under HIPAA. We recommend not sharing highly sensitive medical information through this app. For medical emergencies, contact emergency services immediately.</p>
+    <h2>14. HIPAA Notice</h2>
+    <p>This app is <strong>not</strong> a HIPAA-covered entity or business associate. Do not use it as your official medical record system. For emergencies, contact local emergency services immediately.</p>
 
     <hr style="margin: 40px 0;">
     <p style="text-align: center; color: #666; font-size: 14px;">
-        © 2024 Medical Assistant Doc Notes. All rights reserved.
+        © 2024–2026 Medical HOPI Assistant. All rights reserved.
     </p>
 </body>
 </html>
