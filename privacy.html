@@ -64,7 +64,7 @@
 <body>
     <h1>Privacy Policy</h1>
     <p><strong>Effective Date:</strong> August 15, 2024</p>
-    <p><strong>Last Updated:</strong> May 25, 2026</p>
+    <p><strong>Last Updated:</strong> May 29, 2026</p>
     <p>This policy applies to the <strong>Medical HOPI Assistant</strong> mobile app (iOS and Android) and related services operated by Muhammad Malik / Innovators Generation.</p>
 
     <div class="medical-disclaimer">
@@ -141,27 +141,55 @@
         <p><strong>Payment processing:</strong> Payments are processed by Apple App Store and/or Google Play. We do not store full payment card numbers.</p>
     </div>
 
-    <h2>5. Data Sharing and Third Parties</h2>
-    <p>We do not sell, trade, or rent your personal information. We may share information only as described below:</p>
-    <ul>
-        <li><strong>Our servers:</strong> Chat and HOPI requests are sent to our backend API (for example, <code>/api/chat/direct</code>, <code>/api/hopi</code>) for processing, retrieval-augmented medical knowledge, and session memory.</li>
-        <li><strong>AI / cloud providers:</strong> We may use third-party AI or hosting providers to generate responses. Data sent may include your message text, <code>session_id</code>, and language code.</li>
-        <li><strong>Translation (optional):</strong> If you enable auto-translation, message text may be sent to a translation service (for example, Google Translate) to display results in your chosen language.</li>
-        <li><strong>Apple / Google:</strong> For in-app purchases and platform services.</li>
-        <li><strong>Legal and safety:</strong> When required by law, to protect users, or to prevent fraud/abuse.</li>
-        <li><strong>Business transfers:</strong> In connection with a merger, acquisition, or asset sale (with notice where required).</li>
-    </ul>
-
+    <h2>5. Third-Party AI Service (OpenAI)</h2>
     <div class="highlight">
-        <h3>Direct chat flow (no separate intake questionnaire)</h3>
         <p>
-            In the direct-chat experience, your first message receives a <strong>quick triage</strong> response.
-            A follow-up message in the same session may receive a <strong>full assessment</strong>.
-            We use <code>session_id</code> and optional <code>new_case</code> flags to manage conversation state—not your name or email unless you provide it elsewhere.
+            <strong>Medical HOPI Assistant uses OpenAI</strong> as a third-party AI service provider.
+            When you use Chat, Quick Triage, or HOPI features, your data is sent to <strong>our backend server</strong>
+            (encrypted HTTPS), which forwards it to <strong>OpenAI (GPT-4o API)</strong> to generate AI responses.
         </p>
+        <p><strong>Data sent to our server and OpenAI may include:</strong></p>
+        <ul>
+            <li>Your message text (symptoms, questions, or patient/clinical information you type or dictate)</li>
+            <li>A session identifier (<code>session_id</code>) to keep conversation context</li>
+            <li>Your selected language code (e.g., en, ur, ar)</li>
+            <li>Recent conversation history for context (where applicable)</li>
+        </ul>
+        <p><strong>Who receives this data:</strong></p>
+        <ul>
+            <li><strong>Our backend server</strong> — session management, medical knowledge retrieval (RAG), and routing to OpenAI</li>
+            <li><strong>OpenAI, LLC</strong> — AI text generation via the OpenAI API (<a href="https://openai.com/policies/privacy-policy" target="_blank" rel="noopener">OpenAI Privacy Policy</a>)</li>
+        </ul>
+        <p><strong>Your permission (required):</strong> Before any data is sent, the app shows a
+            <strong>“Permission to Use AI”</strong> dialog that lists what is sent, who receives it, and links to this policy.
+            You must tap <strong>Agree &amp; Continue</strong> before the first AI request. You may tap <strong>Not now</strong> to decline.
+            You can revoke consent anytime in <strong>Settings → Legal &amp; Privacy → Data Sharing Consent</strong>.</p>
+        <p><strong>OpenAI data protection:</strong> Data submitted through the OpenAI API is not used by OpenAI to train
+            or improve their models, per OpenAI’s API data usage policies. We do not sell your data or share it for
+            third-party advertising.</p>
     </div>
 
-    <h2>6. Data Security</h2>
+    <h2>6. Other Third Parties</h2>
+    <p>In addition to OpenAI, we may share limited data with:</p>
+    <ul>
+        <li><strong>Google Translate (optional):</strong> If you enable auto-translation, message text may be sent to Google’s translation service to display results in your chosen language.</li>
+        <li><strong>Apple App Store / Google Play:</strong> Subscription and purchase status (payment card numbers are handled by Apple/Google, not us).</li>
+        <li><strong>Device speech recognition (optional):</strong> Voice dictation may use your device’s on-platform speech-to-text; we do not store raw audio on our servers.</li>
+    </ul>
+
+    <h2>7. Subscription and Payment Information</h2>
+    <div class="subscription-info">
+        <h3>Auto-Renewable Subscriptions</h3>
+        <ul>
+            <li><strong>Premium Monthly:</strong> $9.99/month, automatically renews unless cancelled</li>
+            <li><strong>Premium Yearly:</strong> $99.99/year, automatically renews unless cancelled</li>
+            <li><strong>Cancellation:</strong> Manage subscriptions in your Apple ID or Google Play account settings</li>
+            <li><strong>Refunds:</strong> Contact Apple Support or Google Play support for subscription refunds</li>
+        </ul>
+        <p><strong>Payment processing:</strong> Payments are processed by Apple App Store and/or Google Play. We do not store full payment card numbers.</p>
+    </div>
+
+    <h2>8. Data Security</h2>
     <p>We use reasonable technical and organizational measures, including:</p>
     <ul>
         <li>Encryption of data in transit (HTTPS/TLS)</li>
@@ -171,7 +199,7 @@
     </ul>
     <p>No method of transmission or storage is 100% secure; we cannot guarantee absolute security.</p>
 
-    <h2>7. Data Retention</h2>
+    <h2>9. Data Retention</h2>
     <ul>
         <li><strong>Server chat/HOPI sessions:</strong> Retained as needed to provide the service and session memory; you can clear a session in-app (for example, “New symptom”) or request deletion.</li>
         <li><strong>On-device data:</strong> Settings and usage counters remain until you delete the app or use account/data deletion in Settings.</li>
@@ -179,7 +207,7 @@
         <li><strong>Subscriptions:</strong> Governed by Apple/Google record retention.</li>
     </ul>
 
-    <h2>8. Your Rights and Choices</h2>
+    <h2>10. Your Rights and Choices</h2>
     <ul>
         <li><strong>Clear chat:</strong> Use in-app options to clear conversation history / start a new symptom.</li>
         <li><strong>Delete local data:</strong> Use Settings → delete account/data (where available) or uninstall the app.</li>
@@ -188,13 +216,13 @@
         <li><strong>California / GDPR:</strong> You may have additional rights depending on your region; contact us to exercise them.</li>
     </ul>
 
-    <h2>9. Children's Privacy</h2>
+    <h2>11. Children's Privacy</h2>
     <p>The app is not intended for children under 13. We do not knowingly collect personal information from children under 13. Contact us if you believe a child has provided data.</p>
 
-    <h2>10. International Users</h2>
+    <h2>12. International Users</h2>
     <p>Your information may be processed in the United States or other countries where our service providers operate. By using the app, you understand your data may be transferred internationally.</p>
 
-    <h2>11. Legal Basis (GDPR / UK GDPR)</h2>
+    <h2>13. Legal Basis (GDPR / UK GDPR)</h2>
     <ul>
         <li><strong>Contract:</strong> To provide chat, HOPI, and subscriptions you request</li>
         <li><strong>Legitimate interests:</strong> Security, abuse prevention, and service improvement</li>
@@ -202,10 +230,10 @@
         <li><strong>Legal obligation:</strong> Compliance with applicable law</li>
     </ul>
 
-    <h2>12. Changes to This Policy</h2>
+    <h2>14. Changes to This Policy</h2>
     <p>We may update this Privacy Policy. Material changes will be posted at this URL with an updated “Last Updated” date. Continued use after changes means you accept the updated policy.</p>
 
-    <h2>13. Contact Us</h2>
+    <h2>15. Contact Us</h2>
     <div class="highlight">
         <p><strong>Privacy questions or data requests:</strong></p>
         <p>Email: <a href="mailto:zub165@yahoo.com">zub165@yahoo.com</a></p>
@@ -213,7 +241,7 @@
         <p>Account deletion help: <a href="delete-account.html">Delete account information</a></p>
     </div>
 
-    <h2>14. HIPAA Notice</h2>
+    <h2>16. HIPAA Notice</h2>
     <p>This app is <strong>not</strong> a HIPAA-covered entity or business associate. Do not use it as your official medical record system. For emergencies, contact local emergency services immediately.</p>
 
     <hr style="margin: 40px 0;">
