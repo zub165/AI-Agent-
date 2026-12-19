@@ -64,7 +64,7 @@
 <body>
     <h1>Privacy Policy</h1>
     <p><strong>Effective Date:</strong> August 15, 2024</p>
-    <p><strong>Last Updated:</strong> May 29, 2026</p>
+    <p><strong>Last Updated:</strong> December 19, 2026</p>
     <p>This policy applies to the <strong>Medical HOPI Assistant</strong> mobile app (iOS and Android) and related services operated by Muhammad Malik / Innovators Generation.</p>
 
     <div class="medical-disclaimer">
@@ -98,7 +98,7 @@
         <li>We do <strong>not</strong> require a user account for core chat/HOPI features.</li>
         <li>We do <strong>not</strong> collect precise GPS location in the app.</li>
         <li>We do <strong>not</strong> use third-party advertising SDKs or sell data for advertising in the current app version.</li>
-        <li>We do <strong>not</strong> access your contacts, photos, or HealthKit/clinical records APIs unless a future version explicitly requests permission.</li>
+        <li>We do <strong>not</strong> access your contacts or HealthKit/clinical records APIs, and we do <strong>not</strong> browse your photo library. A photo is used only when you choose one with the system photo picker or camera and send it with a message.</li>
     </ul>
 
     <h2>2. How We Use Your Information</h2>
@@ -122,6 +122,7 @@
             <tr><td>Health</td><td>Symptoms and clinical text you submit</td><td>Generally no (anonymous session)</td></tr>
             <tr><td>User content</td><td>Chat/HOPI text, reports, optional translation text</td><td>Generally no</td></tr>
             <tr><td>Audio</td><td>Voice dictation (device speech recognition)</td><td>Generally no</td></tr>
+            <tr><td>Photos</td><td>Photos you choose to attach to a message (sent to OpenAI for a description)</td><td>Generally no</td></tr>
             <tr><td>Identifiers</td><td><code>session_id</code> for chat memory</td><td>Generally no</td></tr>
             <tr><td>Usage data</td><td>Feature usage / plan limits on device</td><td>Generally no</td></tr>
             <tr><td>Purchases</td><td>Subscription status via App Store / Play</td><td>May be linked to store account</td></tr>
@@ -154,6 +155,7 @@
             <li>A session identifier (<code>session_id</code>) to keep conversation context</li>
             <li>Your selected language code (e.g., en, ur, ar)</li>
             <li>Recent conversation history for context (where applicable)</li>
+            <li>A photo you choose to attach (for example a rash, wound or medicine label). Text in the photo is first read on your device. The photo is then sent to OpenAI, which returns a short description of what is visible. That description is used with your message. We do not keep the photo file on our server after it is described.</li>
         </ul>
         <p><strong>Who receives this data:</strong></p>
         <ul>
